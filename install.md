@@ -15,6 +15,8 @@ bash miniconda.sh -b -p $HOME/miniconda
 rm miniconda.sh
 ```
 
+# Install TissueLab through Conda
+
 **Create a new conda environment (named tissuelab)**
 
 `conda create -n tissuelab -y python`
