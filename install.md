@@ -1,10 +1,18 @@
-**Install conda**
+# Install conda
 
+## On Linux
 ```
 wget -O miniconda.sh \
   https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh \
   && bash miniconda.sh -b -p $HOME/miniconda \
 && rm miniconda.sh
+```
+
+## On Mac
+```
+curl 'https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh' > miniconda.sh
+bash miniconda.sh -b -p $HOME/miniconda 
+rm miniconda.sh
 ```
 
 **Create a new conda environment (named tissuelab)**
