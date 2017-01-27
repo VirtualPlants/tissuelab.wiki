@@ -1,21 +1,36 @@
-# Install conda
+# TissueLab Installation Procedure
 
-## On Linux
+### Prerequisite
+
+* Install **miniconda** to the directory of your choice, e.g. `~/.miniconda`
+
+> - LINUX:
+
 ```
-wget -O miniconda.sh \
-  https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh \
-  && bash miniconda.sh -b -p $HOME/miniconda \
-&& rm miniconda.sh
+wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
+bash Miniconda-latest-Linux-x86_64.sh
+```
+>  - MAC:
+
+```
+wget https://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
+bash Miniconda-latest-MacOSX-x86_64.sh
 ```
 
-## On Mac
+> - Windows:
+
 ```
-curl 'https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh' > miniconda.sh
-bash miniconda.sh -b -p $HOME/miniconda 
-rm miniconda.sh
+TODO
 ```
 
-# Install TissueLab through conda
+* Activate **conda**
+
+```
+CONDA_ROOT=`conda info --root`
+source ${CONDA_ROOT}/bin/activate root
+```
+
+## User Procedure
 
 **Create a new conda environment (named tissuelab)**
 
@@ -38,3 +53,63 @@ conda install -c conda-forge numpy scipy matplotlib vtk -y
 
 **Install cellcomplex**
 `pip install git+https://github.com/VirtualPlants/cellcomplex.git`
+
+
+## Developer procedure
+
+* Install **git**
+
+* Create a file called `tissuelab.yml` containing the list of dependencies
+
+```
+name: tissuelab
+channels:
+  - openalea
+  - defaults
+dependencies:
+  - python=2.7
+  - ipython-qtconsole=3.2.1
+  - jinja2
+  - numpy
+  - scipy
+  - matplotlib=1.5.1
+  - vtk
+  - openalea.sconsx
+  - pip:
+      - pyqode.python
+```  
+ 
+* Define a new **conda** environment 
+ 
+```
+conda create -f tissuelab.yml
+``` 
+
+* Activate the environment
+
+```
+source activate tissuelab
+```
+
+* Download the OpenAlea sources and TissueLab packages to the directory of your choice and install them
+
+```
+git clone https://github.com/openalea/openalea.git
+cd openalea
+python multisetup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/openalea/openalea-components.git
+cd openalea-components
+python multisetup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/cellcomplex.git
+cd cellcomplex
+python setup.py develop --prefix=$CONDA_PREFIX
+```
+```
+git clone https://github.com/VirtualPlants/tissuelab.git
+cd tissuelab
+python setup.py develop --prefix=$CONDA_PREFIX
+```
