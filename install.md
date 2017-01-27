@@ -32,15 +32,19 @@ source ${CONDA_ROOT}/bin/activate root
 
 ## User Procedure
 
-**Create a new conda environment (named tissuelab)**
+* Create a new conda environment (named tissuelab)
 
-`conda create -n tissuelab -y python`
+```
+conda create -n tissuelab -y python
+```
 
-**Activate the env**
+* Activate the environment
 
-`source activate tissuelab`
+```
+source activate tissuelab
+```
 
-**Install the dependencies and populate the env**
+* Install the dependencies and populate the environment
 
 ```
 conda install -c openalea openalea.oalab openalea.components -y
@@ -48,11 +52,17 @@ conda install -c openalea openalea.deploy openalea.sconsx -y
 conda install -c conda-forge numpy scipy matplotlib vtk -y
 ```
 
-**Install TissueLab**
-`pip install git+https://github.com/VirtualPlants/tissuelab.git`
+* Install **TissueLab**
 
-**Install cellcomplex**
-`pip install git+https://github.com/VirtualPlants/cellcomplex.git`
+```
+pip install git+https://github.com/VirtualPlants/tissuelab.git
+```
+
+* Install cellcomplex
+
+```
+pip install git+https://github.com/VirtualPlants/cellcomplex.git
+```
 
 
 ## Developer procedure
