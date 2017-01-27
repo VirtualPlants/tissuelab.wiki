@@ -105,6 +105,9 @@ source activate tissuelab
 
 * Download the OpenAlea sources and TissueLab packages to the directory of your choice and install them
 
+> You may have to do 
+> `export PREFIX=$CONDA_PREFIX`
+
 ```
 git clone https://github.com/openalea/openalea.git
 cd openalea
