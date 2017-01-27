@@ -83,6 +83,8 @@ dependencies:
   - numpy
   - scipy
   - matplotlib=1.5.1
+  - pandas
+  - pillow
   - vtk
   - openalea.sconsx
   - pip:
