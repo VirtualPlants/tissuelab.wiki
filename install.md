@@ -94,7 +94,7 @@ dependencies:
 * Define a new **conda** environment 
  
 ```
-conda create -f tissuelab.yml
+conda env create -f tissuelab.yml
 ``` 
 
 * Activate the environment
