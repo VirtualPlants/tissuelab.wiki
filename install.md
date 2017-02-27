@@ -112,19 +112,23 @@ source activate tissuelab
 git clone https://github.com/openalea/openalea.git
 cd openalea
 python multisetup.py develop --prefix=$CONDA_PREFIX
+cd ..
 ```
 ```
 git clone https://github.com/openalea/openalea-components.git
 cd openalea-components
 python multisetup.py develop --prefix=$CONDA_PREFIX
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/cellcomplex.git
 cd cellcomplex
 python setup.py develop --prefix=$CONDA_PREFIX
+cd ..
 ```
 ```
 git clone https://github.com/VirtualPlants/tissuelab.git
 cd tissuelab
 python setup.py develop --prefix=$CONDA_PREFIX
+cd ..
 ```
