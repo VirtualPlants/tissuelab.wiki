@@ -19,9 +19,8 @@ bash Miniconda-latest-MacOSX-x86_64.sh
 
 > - Windows:
 
-```
-TODO
-```
+Download and execute the installer:
+https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
 * Activate **conda**
 
