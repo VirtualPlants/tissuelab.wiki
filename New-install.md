@@ -6,7 +6,7 @@ Concretely, miniconda will create a new directory for each environment where it 
  
 TissueLab has its own set of required libraries at specific versions, and the safest way to install it and its requirements without affecting the rest of your system is to do it through a new independent conda environment.
 
-### Prerequisite
+## Prerequisite
 
 * Download the miniconda installer from the official website repo.continuum.io
 
@@ -40,17 +40,19 @@ TissueLab has its own set of required libraries at specific versions, and the sa
   * Windows: Execute the installer and follow the instructions
 
   > During the installation you will be asked a number of choices 
-  
-  >     * You can set up the directory of your choice when asked, e.g. `~/.miniconda`
-  
-  >     * Make sure to answer YES when asked to add conda to your PATH
+  >
+  >    * You can set up the directory of your choice when asked, e.g. `~/.miniconda`
+  >
+  >    * Make sure to answer YES when asked to add conda to your PATH
 
 * You should now have miniconda properly installed; test your installation by running `conda` in a terminal to make sure the command is found
 
 ## User Procedure
 
+TissueLab is a Python-written software, compatible with the version 2.7 of the Python language. Conda comes with its own versions of Python, and it is possible to select which one will be used by a conda environment. The last stable version of the TissueLab software is made available on conda through the channel *tissuelab*, and installing it this way will automatically pull all its dependencies.
 
-* Create a new conda environment (named tissuelab)
+
+* Create a new conda environment where to install TissueLab (named tissuelab for instance)
 
 ```
 conda create -n tissuelab -y python=2.7
