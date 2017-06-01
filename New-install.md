@@ -69,6 +69,12 @@ source activate tissuelab-env
 > source deactivate
 > ```
 
+Once the environment is activated, anything conda installs will be stored in the specific environment directory under the miniconda directory you specified during the installation. You can see the path to this directory using the command:
+
+```
+echo $CONDA_PREFIX
+```
+
 The last stable version of the TissueLab software is made available on conda through the channel *tissuelab* (a specific repository on the conda servers), and installing it this way will automatically pull all its dependencies.
 
 * Install TissueLab and its dependencies from the tissuelab channel
