@@ -1,22 +1,18 @@
-# TissueLab Installation Procedure
+# TissueLab Installation Procedure using Conda
+
+Conda is a tool to install and manage different software libraries, binaries and packages, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of each library (distinct from the one of your general system) so that you can make installations that would be incompatible with the rest of your system without impacting its functioning and breaking everything!
+
+TissueLab has its own set of required libraries at specific versions, and the safest way to install it and its requirements without affecting the rest of your system is to do it through a new independent conda environment.
 
 ### Prerequisite
 
-* Download the miniconda installer from repo.continuum.io
+* Download the miniconda installer from the official website repo.continuum.io
 
-  * LINUX:
+  * LINUX: https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 
-https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
+  * MAC: https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
 
-
-    * MAC:
-
-https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
-
-
-    * Windows:
-
-https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
+  * Windows: https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
 
 * Install **miniconda**, setting the directory of your choice when asked, e.g. `~/.miniconda`
@@ -50,7 +46,6 @@ Execute the installer and follow the instructions
 
 ## User Procedure
 
-Conda is a tool to install and manage different software libraries, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of the libraries (distinct from the one of your general system) so that you can install libraries that would be incompatible with the rest of your system without impacting the functioning on the system! 
 
 * Create a new conda environment (named tissuelab)
 
