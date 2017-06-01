@@ -19,14 +19,14 @@ TissueLab has its own set of required libraries at specific versions, and the sa
 
 * Make sure to answer YES when asked to add conda to your PATH
 
-    * LINUX: Open a new terminal window, go to the directory where you downloaded the installer and run:
+  * LINUX: Open a new terminal window, go to the directory where you downloaded the installer and run:
 
-```
-bash Miniconda2-latest-Linux-x86_64.sh
-rm Miniconda2-latest-Linux-x86_64.sh
-```
+    ```
+    bash Miniconda2-latest-Linux-x86_64.sh
+    rm Miniconda2-latest-Linux-x86_64.sh
+    ```
 
-    * MAC: Open a new terminal window, go to the directory where you downloaded the installer and run:
+  * MAC: Open a new terminal window, go to the directory where you downloaded the installer and run:
 
 ```
 bash Miniconda2-latest-MacOSX-x86_64.sh
