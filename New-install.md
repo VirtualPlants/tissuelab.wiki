@@ -18,12 +18,10 @@ TissueLab has its own set of required libraries at specific versions, and the sa
 
 >You can also use the `wget` to perform this download from the shell (LINUX or MAC):
 >
->  * LINUX: `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
+>    * LINUX: `wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh`
 
 
 * Install **miniconda** by running the installer: 
-  * Set the directory of your choice when asked, e.g. `~/.miniconda`
-  * Make sure to answer YES when asked to add conda to your PATH
 
   * LINUX: Open a new terminal window, go to the directory where you downloaded the installer and run:
 
@@ -40,6 +38,9 @@ TissueLab has its own set of required libraries at specific versions, and the sa
     ```
 
   * Windows: Execute the installer and follow the instructions
+
+> Set up the directory of your choice when asked, e.g. `~/.miniconda`
+> Make sure to answer YES when asked to add conda to your PATH
 
 * You should now have miniconda properly installed; test your installation by running `conda` in a terminal to make sure the command is found
 
