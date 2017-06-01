@@ -7,13 +7,13 @@
 > - LINUX:
 
 ```
-wget https://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh
+wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 bash Miniconda-latest-Linux-x86_64.sh
 ```
 >  - MAC:
 
 ```
-wget https://repo.continuum.io/miniconda/Miniconda-latest-MacOSX-x86_64.sh
+wget https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
 bash Miniconda-latest-MacOSX-x86_64.sh
 ```
 
@@ -23,3 +23,5 @@ Download and execute the installer:
 https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
 * Make sure to answer YES when asked to add conda to your PATH
+
+## User Procedure
