@@ -49,7 +49,7 @@ TissueLab has its own set of required libraries at specific versions, and the sa
 
 ## User Procedure
 
-TissueLab is a Python-written software, compatible with the version 2.7 of the Python language. Conda comes with its own versions of Python, and it is possible to select which one will be used by a conda environment. The last stable version of the TissueLab software is made available on conda through the channel *tissuelab*, and installing it this way will automatically pull all its dependencies.
+TissueLab is a Python-written software, compatible with the version 2.7 of the Python language. Conda comes with different versions of Python, independent from the one of your system, and it is possible to select which one will be used by each conda environment. The last stable version of the TissueLab software is made available on conda through the channel *tissuelab*, and installing it this way will automatically pull all its dependencies.
 
 
 * Create a new conda environment where to install TissueLab (named tissuelab for instance)
