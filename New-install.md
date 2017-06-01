@@ -9,12 +9,12 @@
 https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 
 
-> - MAC:
+    * MAC:
 
 https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
 
 
-> - Windows:
+    * Windows:
 
 https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
@@ -23,7 +23,7 @@ https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
 * Make sure to answer YES when asked to add conda to your PATH
 
-> - LINUX:
+    * LINUX:
 
 Open a new terminal window, go to the directory where you downloaded the installer and run:
 
@@ -31,7 +31,7 @@ Open a new terminal window, go to the directory where you downloaded the install
 bash Miniconda2-latest-Linux-x86_64.sh
 rm Miniconda2-latest-Linux-x86_64.sh
 ```
->  - MAC:
+    * MAC:
 
 Open a new terminal window, go to the directory where you downloaded the installer and run:
 
@@ -40,8 +40,28 @@ bash Miniconda2-latest-MacOSX-x86_64.sh
 rm Miniconda2-latest-Linux-x86_64.sh
 ```
 
-> - Windows:
+    * Windows:
 
 Execute the installer and follow the instructions
 
+* You should now have miniconda properly installed; test your installation by running `conda` in a terminal to make sure the command is found
+
 ## User Procedure
+
+* Create a new conda environment (named tissuelab)
+
+```
+conda create -n tissuelab -y python=2.7
+```
+
+* Activate the environment
+
+```
+source activate tissuelab
+```
+
+* Install TissueLab and its dependencies
+
+```
+conda install -c tissuelab tissuelab.tissuelab
+```
