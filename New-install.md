@@ -50,6 +50,8 @@ Execute the installer and follow the instructions
 
 ## User Procedure
 
+Conda is a tool to install and manage different software libraries, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of the libraries (distinct from the one of your general system) so that you can install libraries that would be incompatible with the rest of your system without impacting the functioning on the system! 
+
 * Create a new conda environment (named tissuelab)
 
 ```
