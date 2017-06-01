@@ -22,4 +22,4 @@ bash Miniconda-latest-MacOSX-x86_64.sh
 Download and execute the installer:
 https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
-* Make sure to answer **yes** when asked to add conda to your PATH
+* Make sure to answer YES when asked to add conda to your PATH
