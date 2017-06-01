@@ -40,6 +40,7 @@ TissueLab has its own set of required libraries at specific versions, and the sa
   * Windows: Execute the installer and follow the instructions
 
 > Set up the directory of your choice when asked, e.g. `~/.miniconda`
+>
 > Make sure to answer YES when asked to add conda to your PATH
 
 * You should now have miniconda properly installed; test your installation by running `conda` in a terminal to make sure the command is found
