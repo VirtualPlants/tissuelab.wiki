@@ -31,6 +31,7 @@ Open a new terminal window, go to the directory where you downloaded the install
 bash Miniconda2-latest-Linux-x86_64.sh
 rm Miniconda2-latest-Linux-x86_64.sh
 ```
+
     * MAC:
 
 Open a new terminal window, go to the directory where you downloaded the installer and run:
@@ -39,6 +40,7 @@ Open a new terminal window, go to the directory where you downloaded the install
 bash Miniconda2-latest-MacOSX-x86_64.sh
 rm Miniconda2-latest-Linux-x86_64.sh
 ```
+
 
     * Windows:
 
