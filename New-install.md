@@ -75,10 +75,19 @@ Once the environment is activated, anything conda installs will be stored in the
 echo $CONDA_PREFIX
 ```
 
-The last stable version of the TissueLab software is stored as a package of software and libraries on the conda servers in our repository named tissuelab (conda calls these repositories *channels*). Installing the package this way will automatically pull all the dependencies (including other packages developed by our team stored on the same channel) and install them in the conda environment directory.
+The last stable version of the TissueLab software is stored as a package named tissuelab.tissuelab on the conda servers in our repository named tissuelab (conda calls these repositories *channels*). Installing the package this way will automatically pull all the dependencies (including both third-party packages -Qt, numpy, VTK- and packages developed by our team stored on the same channel) and install them in the conda environment directory.
 
 * Install TissueLab and its dependencies from the tissuelab channel:
 
 ```
 conda install -c tissuelab tissuelab.tissuelab
 ```
+
+## Running TissueLab
+
+Open a terminal window, and activate the conda environment where TissueLab has been installed
+
+```
+source activate tissuelab-env
+```
+
