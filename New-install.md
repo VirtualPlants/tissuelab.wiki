@@ -4,13 +4,18 @@
 
 * Download the miniconda installer from repo.continuum.io
 
-- LINUX:
+> - LINUX:
+
 https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 
-- MAC:
+
+> - MAC:
+
 https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
 
-- Windows:
+
+> - Windows:
+
 https://repo.continuum.io/miniconda/Miniconda2-latest-Windows-x86_64.exe
 
 
