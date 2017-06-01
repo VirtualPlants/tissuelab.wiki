@@ -4,7 +4,7 @@
 
 * Download the miniconda installer from repo.continuum.io
 
-> - LINUX:
+  * LINUX:
 
 https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
 
