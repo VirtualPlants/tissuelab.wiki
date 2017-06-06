@@ -1,6 +1,6 @@
 # Installing TissueLab using Conda
 
-## Table of Contents
+### Table of Contents
 - [Prerequisite : install Miniconda](#prerequisite--install-miniconda)
 - [User Procedure](#user-procedure)
 - [Running TissueLab](#running-tissuelab)
