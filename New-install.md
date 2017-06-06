@@ -134,6 +134,14 @@ dependencies:
   - pyqode.python
   - zeroc-ice
 ```
+* In a new terminal window, go to your home directory and create the environment and activate it :
+
+```
+conda env create -f tissuelab-dev.yml
+source activate tissuelab-dev
+```
+
+The dependencies required to run TissueLab (IPython, NumPy, VTK, and so on) are now installed. The software itself 
 
 ```
 git clone https://github.com/openalea/openalea.git
