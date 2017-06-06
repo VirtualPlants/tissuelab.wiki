@@ -134,3 +134,32 @@ dependencies:
   - pyqode.python
   - zeroc-ice
 ```
+
+```
+git clone https://github.com/openalea/openalea.git
+cd openalea
+git checkout develop
+python multisetup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
+```
+```
+git clone https://github.com/openalea/openalea-components.git
+cd openalea-components
+git checkout develop
+python multisetup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
+```
+```
+git clone https://github.com/VirtualPlants/cellcomplex.git
+cd cellcomplex
+git checkout develop
+python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
+```
+```
+git clone https://github.com/VirtualPlants/tissuelab.git
+cd tissuelab
+git checkout develop
+python setup.py develop --prefix=$CONDA_ENV_PATH
+cd ..
+```
