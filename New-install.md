@@ -1,5 +1,10 @@
 # Installing TissueLab using Conda
 
+## Table of Contents
+- [Prerequisite : install Miniconda](#prerequisite)
+- [User Procedure](#user)
+- [Running TissueLab](#run)
+
 Conda is a tool to install and manage different software libraries, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of each library (distinct from the one of your general system) so that you can make installations that would be incompatible with the rest of your system without impacting its functioning and breaking everything!
 
 Concretely, miniconda will create a new directory for each environment where it will download libraries, binaries and packages. The command `source activate environment_name` modifies your environment variables (e.g. PATH, PYTHONPATH) so that your system points onto this directory. To recover your general system installation, you simply need to run the command `source deactivate`.
