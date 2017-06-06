@@ -141,7 +141,14 @@ conda env create -f tissuelab-dev.yml
 source activate tissuelab-dev
 ```
 
-The dependencies required to run TissueLab (IPython, NumPy, VTK, and so on) are now installed. The software itself 
+The dependencies required to run TissueLab (IPython, NumPy, VTK, and so on) are now installed. The software itself is stored on GitHub in different repositories corresponding to different functionalities. It will be necessary to download and install them all to install TissueLab. To do so, you can create a new directory where to place source code, if you don't already have one, for instance :
+
+```
+mkdir ~/Development
+cd ~/Development
+```
+
+The source code needs to be downloaded one repository at a time, and the corresponding Python package(s) installed into your system by executing the `setup.py` installation file :
 
 ```
 git clone https://github.com/openalea/openalea.git
