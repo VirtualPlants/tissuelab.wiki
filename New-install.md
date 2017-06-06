@@ -6,7 +6,7 @@ Concretely, miniconda will create a new directory for each environment where it 
  
 TissueLab has its own set of required libraries at specific versions, and the safest way to install it and its requirements without affecting the rest of your system is to do it through a new independent conda environment.
 
-## Prerequisite
+## Prerequisite : install Miniconda
 
 * Download the miniconda installer from the official website repo.continuum.io
 
