@@ -111,4 +111,26 @@ Alternatively, if you wish to contribute to the TissueLab project or simply want
 
 The first step consists in creating a new conda environment that will contain all the third-party dependencies of the software. Conda offers the possibility of creating an environment directly from a YAML file listing dependency libraries (along with their version) and the channels where to find them. 
 
-* Create a file called tissuelab-dev.yml 
+* Create a file called `tissuelab-dev.yml` in your home directory containing the following:
+
+```
+name: tissuelab-dev
+channels:
+  - openalea
+  - tissuelab
+  - defaults
+dependencies:
+  - python=2.7
+  - ipython-qtconsole=3.2.1
+  - jinja2
+  - numpy
+  - scipy=0.16
+  - matplotlib=1.5.1
+  - pandas
+  - pillow
+  - vtk=5
+  - nose
+  - openalea.sconsx
+  - pyqode.python
+  - zeroc-ice
+```
