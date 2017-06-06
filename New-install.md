@@ -5,6 +5,8 @@
 * [User Procedure](#user-procedure)
 * [Running TissueLab](#running-tissuelab)
 * [Developer Procedure](#developer-procedure)
+***
+
 
 Conda is a tool to install and manage different software libraries, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of each library (distinct from the one of your general system) so that you can make installations that would be incompatible with the rest of your system without impacting its functioning and breaking everything!
 
@@ -105,6 +107,8 @@ oalab -e tissue
 
 ## Developer Procedure
 
-Alternatively, if you wish to contribute to the TissueLab project or simply want to use experimental, development branches of the software, it is necessary that you get access to the source code of the libraries developed by our team. This code is made freely available on the code hosting platform [https://github.com/VirtualPlants](GitHub) under the CECILL-C license.
+Alternatively, if you wish to contribute to the TissueLab project or simply want to use experimental, development branches of the software, it is necessary that you get access to the source code of the libraries developed by our team. This code is made freely available on the code hosting platform [GitHub](https://github.com/VirtualPlants) under the CECILL-C license.
 
 The first step consists in creating a new conda environment that will contain all the third-party dependencies of the software. Conda offers the possibility of creating an environment directly from a YAML file listing dependency libraries (along with their version) and the channels where to find them. 
+
+* Create a file called tissuelab-dev.yml 
