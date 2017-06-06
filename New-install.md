@@ -1,9 +1,10 @@
 # Installing TissueLab using Conda
 
 ### Table of Contents
-- [Prerequisite : install Miniconda](#prerequisite--install-miniconda)
-- [User Procedure](#user-procedure)
-- [Running TissueLab](#running-tissuelab)
+* [Prerequisite : Install Miniconda](#prerequisite--install-miniconda)
+* [User Procedure](#user-procedure)
+* [Running TissueLab](#running-tissuelab)
+* [Developer Procedure](#developer-procedure)
 
 Conda is a tool to install and manage different software libraries, possibly at different versions, into independent system configurations called *environments*. Each environment has a name and stores its own version of each library (distinct from the one of your general system) so that you can make installations that would be incompatible with the rest of your system without impacting its functioning and breaking everything!
 
@@ -11,7 +12,7 @@ Concretely, miniconda will create a new directory for each environment where it 
  
 TissueLab has its own set of required libraries at specific versions, and the safest way to install it and its requirements without affecting the rest of your system is to do it through a new independent conda environment.
 
-## Prerequisite : install Miniconda
+## Prerequisite : Install Miniconda
 
 * Download the miniconda installer from the official website repo.continuum.io
 
@@ -101,3 +102,9 @@ Launch the OpenAleaLab application with the *Tissue* extension to have access to
 ```
 oalab -e tissue
 ```
+
+## Developer Procedure
+
+Alternatively, if you wish to contribute to the TissueLab project or simply want to use experimental, development branches of the software, it is necessary that you get access to the source code of the libraries developed by our team. This code is made freely available on the code hosting platform [https://github.com/VirtualPlants](GitHub) under the CECILL-C license.
+
+The first step consists in creating a new conda environment that will contain all the third-party dependencies of the software. Conda offers the possibility of creating an environment directly from a YAML file listing dependency libraries (along with their version) and the channels where to find them. 
