@@ -178,3 +178,10 @@ git checkout develop
 python setup.py develop --prefix=$CONDA_PREFIX
 cd ..
 ```
+
+```
+git clone https://github.com/VirtualPlants/timagetk.git
+cd timagetk
+python setup.py develop --prefix=$CONDA_PREFIX
+cd ..
+```
