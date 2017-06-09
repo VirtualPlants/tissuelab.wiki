@@ -180,6 +180,13 @@ cd ..
 ```
 
 ```
+git clone https://github.com/VirtualPlants/tissue_analysis.git
+cd tissue_analysis
+python setup.py develop --prefix=$CONDA_PREFIX
+cd ..
+```
+
+```
 git clone https://github.com/VirtualPlants/timagetk.git
 cd timagetk
 python setup.py develop --prefix=$CONDA_PREFIX
