@@ -158,7 +158,7 @@ python multisetup.py develop --prefix=$CONDA_PREFIX
 cd ..
 ```
 
-> In case of errors, you may have to do `export PREFIX=$CONDA_ENV_PATH`
+> In case of errors, you may have to do `export PREFIX=$CONDA_PREFIX`
 
 ```
 git clone https://github.com/openalea/openalea-components.git
